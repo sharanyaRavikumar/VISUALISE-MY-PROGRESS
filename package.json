@@ -1,0 +1,29 @@
+{
+  "name": "visualise-my-progress",
+  "version": "1.0.0",
+  "description": "A small hobby project to learn TypeScript and other tech stacks",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sharanyaRavikumar/VISUALISE-MY-PROGRESS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sharanyaRavikumar/VISUALISE-MY-PROGRESS/issues"
+  },
+  "homepage": "https://github.com/sharanyaRavikumar/VISUALISE-MY-PROGRESS#readme",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
